@@ -1,0 +1,15 @@
+name: Day_Automation_Check
+
+on:
+  push:
+
+jobs:
+  test_script:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout Code
+        uses: actions/checkout@v2
+
+      - name: Run Script
+        run: bash setup_server.sh
